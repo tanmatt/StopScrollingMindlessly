@@ -3,3 +3,4 @@
 test-reports/
 *.zip
 test_report.txt
+node_modules/
